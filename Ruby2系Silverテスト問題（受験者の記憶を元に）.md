@@ -57,7 +57,10 @@ Ruby rubyにマッチするもの。(２つ)
 /\ARuby|ruby\z/
 /\A [Rr] u b y\z/ 
 /\AR|ruby\z/
+```
 
+
+```
 x = 012
 p x
 ```
