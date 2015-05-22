@@ -30,14 +30,14 @@ Git for Windowsをインストール
 
 ### Mac
 
-Git OS X Installer、またはMacPortsを利用してインストール
+Git OS X Installer、またHomebrewを利用してインストール
 
 - Git OS X Installerを使う場合
   -  http://sourceforge.net/projects/git-osx-installer/
-- MacPortsを使う場合
+- Homebrewを使う場合
 
 ```
-$ sudo port install git-core +svn +doc +bash_completion +gitweb
+$ brew install git
 ```
 
 もしくはGUI対応のGit ClientであるSourceTreeをインストール
